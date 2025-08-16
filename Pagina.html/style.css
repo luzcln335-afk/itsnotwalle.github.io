@@ -1,0 +1,50 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+  color: #222;
+  line-height: 1.6;
+}
+header {
+  background: #d32f2f;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+section {
+  margin-bottom: 30px;
+}
+h2 {
+  border-bottom: 2px solid #d32f2f;
+  padding-bottom: 5px;
+}
+ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #ddd;
+  margin-top: 40px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff; /* Para que el texto se vea sobre fondos oscuros */
+  background: url("Checo1.webp") no-repeat center center fixed;
+  background-size: cover; /* Ajusta la imagen para que cubra toda la pantalla */
+}
